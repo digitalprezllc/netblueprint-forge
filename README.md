@@ -19,7 +19,7 @@ You land in **Acme Anvil & Rocket Co.**, a fictional company with a set of sampl
 
 What to expect in the demo:
 
-- The sample models are read-only. What you create is yours alone: other visitors do not see it. Your sandbox is found again from the same browser; another browser starts a new, empty one.
+- The sample models are read-only. What you create is yours alone: other visitors do not see it. Each sandbox has a code, shown when you enter and in your account menu. Use it with the demo's username and password to open your sandbox from another browser. Anyone with the code can open your sandbox, so keep it to yourself; it does not extend the 30 days.
 - You can have the AI build a model from your description, up to two a day. The two are counted per network address, so people behind one address share them, and a large first build is the only one that day.
 - If the assistant says it is being set up, it will be back shortly; the sample models are open meanwhile.
 - All visitors share one monthly AI budget. When it is used up, the assistant stops until the next calendar month and everything else keeps working.
