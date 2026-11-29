@@ -43,4 +43,4 @@ Releases 0.6.1 to 0.13.3 remain under the terms they were published with. Models
 
 Licensing and questions: subscriptions@digitalprez.com
 
-Copyright (c) 2025-2026 DigitalPrez, LLC. All rights reserved. "NetBlueprint Forge" and "DigitalPrez" are trademarks of DigitalPrez, LLC.
+Copyright (c) 1998-2026 DigitalPrez, LLC. All rights reserved. "NetBlueprint Forge" and "DigitalPrez" are trademarks of DigitalPrez, LLC.
